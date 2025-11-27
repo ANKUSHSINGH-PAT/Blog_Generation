@@ -3,7 +3,7 @@ from langgraph.graph import StateGraph, START, END
 from src.states.blogstate import BlogState
 from src.nodes.blog_node import BlogNode
 
-class GrapaBuilder:
+class GraphBuilder:
     def __init__(self,llm):
         self.llm = llm
         self.graph=StateGraph(BlogState)
@@ -19,7 +19,5 @@ class GrapaBuilder:
         self.graph.add_edge("content_creation",END)
         return self.graph
     def setup_graph(self,usecase:str):
-        if usecase=="topic":
-            return self.build_graph()
-        return self.graph.compile()
+        return self.build_graph()
 

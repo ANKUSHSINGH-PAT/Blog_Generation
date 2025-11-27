@@ -166,6 +166,7 @@ dependencies = [
     { name = "langchain-core" },
     { name = "langchain-groq" },
     { name = "langgraph" },
+    { name = "pydantic" },
     { name = "uvicorn" },
     { name = "watchdog" },
 ]
@@ -179,6 +180,7 @@ requires-dist = [
     { name = "langchain-core", specifier = ">=1.0.4" },
     { name = "langchain-groq", specifier = ">=1.0.1" },
     { name = "langgraph", specifier = ">=1.0.3" },
+    { name = "pydantic", specifier = ">=2.12.4" },
     { name = "uvicorn", specifier = ">=0.38.0" },
     { name = "watchdog", specifier = ">=6.0.0" },
 ]
