@@ -6,5 +6,6 @@ langchain_groq
 fastapi
 watchdog
 uvicorn
-langchain-cli[inmem]
 Pydantic
+langgraph-cli[inmem]
+langchain_groq
